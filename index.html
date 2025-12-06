@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leah Achieng Joseph - IT Professional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --turquoise: #40e0d0;
+            --turquoise-dark: #20b2aa;
+            --turquoise-light: #afeeee;
+            --white: #ffffff;
+            --gray-light: #f8f9fa;
+            --gray: #e9ecef;
+            --gray-dark: #495057;
+            --dark: #212529;
+        }
+        
+        body {
+            background-color: var(--white);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--turquoise-dark);
+            text-decoration: none;
+        }
+        
+        .logo span {
+            color: var(--dark);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--turquoise);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            background: linear-gradient(135deg, var(--turquoise-light) 0%, var(--white) 100%);
+        }
+        
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        
+        .hero-text {
+            flex: 1;
+        }
+        
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .hero-image img {
+            max-width: 300px;
+            border-radius: 50%;
+            border: 8px solid var(--turquoise);
+            box-shadow: 0 10px 30px rgba(64, 224, 208, 0.3);
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+        
+        .hero h2 {
+            font-size: 1.8rem;
+            color: var(--turquoise-dark);
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--gray-dark);
+            max-width: 600px;
+        }
+        
+        .tagline {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--turquoise-dark);
+            margin: 20px 0;
+            padding-left: 20px;
+            border-left: 4px solid var(--turquoise);
+        }
+        
+        .social-accounts {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+        
+        .social-account {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background-color: var(--turquoise);
+            border-radius: 50%;
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s;
+            font-size: 1.2rem;
+        }
+        
+        .social-account:hover {
+            background-color: var(--turquoise-dark);
+            transform: translateY(-5px);
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--turquoise);
+            color: var(--white);
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: var(--turquoise-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(64, 224, 208, 0.4);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--turquoise);
+            color: var(--turquoise-dark);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--turquoise);
+            color: var(--white);
+        }
+        
+        /* Section Styling */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--turquoise-dark);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--turquoise);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        /* About Section */
+        .about-content {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .about-text {
+            flex: 2;
+        }
+        
+        .about-text p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .tech-tag {
+            background-color: var(--turquoise-light);
+            color: var(--turquoise-dark);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .about-highlights {
+            flex: 1;
+            background-color: var(--gray-light);
+            padding: 30px;
+            border-radius: 10px;
+            border-top: 5px solid var(--turquoise);
+        }
+        
+        .highlight-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .highlight-item i {
+            color: var(--turquoise);
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+        
+        /* Skills & Experience */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .skill-category {
+            background-color: var(--gray-light);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+        
+        .skill-category:hover {
+            transform: translateY(-10px);
+        }
+        
+        .skill-category h3 {
+            color: var(--turquoise-dark);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .skill-list {
+            list-style-type: none;
+        }
+        
+        .skill-list li {
+            padding: 10px 0;
+            border-bottom: 1px dashed var(--gray);
+            display: flex;
+            align-items: center;
+        }
+        
+        .skill-list li:before {
+            content: '▸';
+            color: var(--turquoise);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        .skill-list li:last-child {
+            border-bottom: none;
+        }
+        
+        /* Experience Timeline */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 50px auto;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: var(--turquoise);
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            margin-bottom: 50px;
+            position: relative;
+            width: 45%;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 55%;
+        }
+        
+        .timeline-content {
+            background-color: var(--gray-light);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-left: 4px solid var(--turquoise);
+        }
+        
+        .timeline-date {
+            font-weight: 600;
+            color: var(--turquoise-dark);
+            margin-bottom: 10px;
+        }
+        
+        .timeline-content h3 {
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+        
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .project-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            border-top: 5px solid var(--turquoise);
+            cursor: pointer;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .project-content {
+            padding: 25px;
+        }
+        
+        .project-title {
+            font-size: 1.5rem;
+            color: var(--turquoise-dark);
+            margin-bottom: 15px;
+        }
+        
+        .project-description {
+            margin-bottom: 20px;
+            color: var(--gray-dark);
+        }
+        
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .tech-badge {
+            background-color: var(--turquoise-light);
+            color: var(--turquoise-dark);
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        /* Project Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            background-color: var(--white);
+            width: 90%;
+            max-width: 800px;
+            border-radius: 10px;
+            padding: 30px;
+            position: relative;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.8rem;
+            color: var(--dark);
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+        
+        .close-modal:hover {
+            color: var(--turquoise);
+        }
+        
+        .modal-title {
+            font-size: 2rem;
+            color: var(--turquoise-dark);
+            margin-bottom: 20px;
+        }
+        
+        .modal-body {
+            margin-bottom: 30px;
+        }
+        
+        .modal-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        /* Education & Certifications */
+        .education-certs {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .cert-box {
+            background-color: var(--gray-light);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-top: 5px solid var(--turquoise);
+        }
+        
+        .cert-box h3 {
+            color: var(--turquoise-dark);
+            margin-bottom: 15px;
+        }
+        
+        /* Contact Section */
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .contact-item {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--gray-light);
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        
+        .contact-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .contact-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--turquoise);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+        }
+        
+        .contact-icon i {
+            color: var(--white);
+            font-size: 1.5rem;
+        }
+        
+        .contact-link {
+            text-decoration: none;
+            color: var(--turquoise-dark);
+            font-weight: 500;
+        }
+        
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+        
+        .resume-upload {
+            background-color: var(--gray-light);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .upload-btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: var(--turquoise);
+            color: var(--white);
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: all 0.3s;
+        }
+        
+        .upload-btn:hover {
+            background-color: var(--turquoise-dark);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .footer-section h3 {
+            color: var(--turquoise);
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+        
+        .contact-info p {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-info i {
+            margin-right: 10px;
+            color: var(--turquoise);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--turquoise);
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .timeline:before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                padding-left: 70px;
+            }
+            
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            section {
+                padding: 60px 0;
+            }
+            
+            .hero {
+                padding: 60px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .btn {
+                padding: 10px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">LEAH<span>JOSEPH</span></a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Leah Achieng Joseph</h1>
+                    <h2>IT Professional & Full Stack Developer</h2>
+                    <p class="tagline">I like to craft solid and scalable digital solutions with great user experiences.</p>
+                    <p>Proactive and detail-oriented IT professional transitioning from business operations and customer service into the IT world. Equipped with strong analytical abilities, accuracy in handling data, and experience managing business systems and people-focused environments.</p>
+                    
+                    <div class="social-accounts">
+                        <a href="https://linkedin.com/in/leahajoseph" target="_blank" class="social-account">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/lea-j-ops" target="_blank" class="social-account">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://twitter.com/@leahAchi" target="_blank" class="social-account">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://codepen.io/leahajoseph" target="_blank" class="social-account">
+                            <i class="fab fa-codepen"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-buttons" style="margin-top: 30px;">
+                        <a href="#contact" class="btn">Get In Touch</a>
+                        <a href="#projects" class="btn btn-outline">View Projects</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://ui-avatars.com/api/?name=Leah+Joseph&background=40e0d0&color=fff&size=300" alt="Leah Achieng Joseph">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Personal Summary</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am an IT professional with a unique background in business operations and customer service, now transitioning into the tech world with a focus on Full Stack Development, MERN stack, and Cybersecurity.</p>
+                    <p>My experience in managing daily business operations, financial records, and team performance has equipped me with strong analytical abilities and attention to detail that translate well into IT projects and system management.</p>
+                    <p>I am passionate about creating efficient, user-friendly digital solutions while maintaining security best practices. My volunteer work has also strengthened my commitment to using technology for social good and community development.</p>
+                    
+                    <h3 style="margin-top: 30px; color: var(--turquoise-dark);">Technical Skills & Technologies</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Cybersecurity</span>
+                        <span class="tech-tag">AI Tools</span>
+                        <span class="tech-tag">Git</span>
+                    </div>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <i class="fas fa-bullseye"></i>
+                        <div>
+                            <h4>Detail-Oriented</h4>
+                            <p>Precision in handling data and systems</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h4>People-Focused</h4>
+                            <p>Experience in team leadership & coordination</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-rocket"></i>
+                        <div>
+                            <h4>Fast Learner</h4>
+                            <p>Quick to adapt to new technologies</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" style="background-color: var(--gray-light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Skills & Competencies</h2>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Technical Skills</h3>
+                    <ul class="skill-list">
+                        <li>Cybersecurity Fundamentals</li>
+                        <li>Web Development (HTML, CSS, JavaScript, Python)</li>
+                        <li>Full-Stack Development (MERN Stack)</li>
+                        <li>AI Tools for Graphic & Digital Design</li>
+                        <li>Data Entry & Digital Record Management</li>
+                        <li>Basic IT Troubleshooting & User Support</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Professional Skills</h3>
+                    <ul class="skill-list">
+                        <li>Google Workspace & Cloud Productivity Tools</li>
+                        <li>Communication & Client Support</li>
+                        <li>Team Leadership & Staff Coordination</li>
+                        <li>Time Management & Organization</li>
+                        <li>Project Management</li>
+                        <li>Community Engagement & Mentorship</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Areas of Interest</h3>
+                    <ul class="skill-list">
+                        <li>Cybersecurity and Ethical Digital Practices</li>
+                        <li>AI and Modern Digital Design Tools</li>
+                        <li>Technology Learning and Innovation</li>
+                        <li>Motivational Speaking</li>
+                        <li>Educational Documentaries</li>
+                        <li>Community Work and Volunteer Programs</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-title">
+                <h2>Work & Volunteer Experience</h2>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">June 2020 – Nov 2025</div>
+                        <h3>Manager & Accountant — Annabella's</h3>
+                        <p><strong>Key Achievements & Responsibilities:</strong></p>
+                        <ul>
+                            <li>Managed daily business operations and ensured efficient workflow</li>
+                            <li>Maintained financial records, including accounts payable/receivable and payroll</li>
+                            <li>Reconciled financial transactions and ensured regulatory compliance</li>
+                            <li>Led hiring, onboarding, and team performance oversight</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2017 – Present</div>
+                        <h3>Volunteer — VIO/GDD Volunteers Group</h3>
+                        <p><strong>Key Achievements & Responsibilities:</strong></p>
+                        <ul>
+                            <li>Participated in donation drives for children, the elderly, and families in need</li>
+                            <li>Assisted in programs supporting children with disabilities</li>
+                            <li>Engaged in outreach, social justice advocacy, and emergency relief</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" style="background-color: var(--gray-light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Projects</h2>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card" data-project="1">
+                    <div class="project-content">
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-description">A responsive portfolio website built with HTML5, CSS3, and JavaScript featuring modern design principles and smooth animations.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Responsive Design</span>
+                        </div>
+                        <a class="btn view-project-btn">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="2">
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">Full-stack e-commerce application with user authentication, product catalog, and payment integration.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                            <span class="tech-badge">Express</span>
+                        </div>
+                        <a class="btn view-project-btn">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="3">
+                    <div class="project-content">
+                        <h3 class="project-title">Security Dashboard</h3>
+                        <p class="project-description">A cybersecurity monitoring dashboard that displays security metrics and alerts for system administrators.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Cybersecurity</span>
+                            <span class="tech-badge">Data Visualization</span>
+                        </div>
+                        <a class="btn view-project-btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modals -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title" id="modal-project-title">Portfolio Website</h2>
+            <div class="modal-body" id="modal-project-body">
+                <!-- Project details will be loaded here -->
+            </div>
+            <div class="modal-tech" id="modal-project-tech">
+                <!-- Technology badges will be loaded here -->
+            </div>
+            <a href="#" class="btn" id="modal-project-link" target="_blank">View Live Project</a>
+        </div>
+    </div>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <div class="container">
+            <div class="section-title">
+                <h2>Training & Certifications</h2>
+            </div>
+            
+            <div class="education-certs">
+                <div class="cert-box">
+                    <h3>Ongoing & Completed Certifications</h3>
+                    <ul class="skill-list">
+                        <li>Cybersecurity — Cyber Security (Ongoing)</li>
+                        <li>Full-Stack Development (MERN Stack) - PLP</li>
+                        <li>AI for Graphic Design</li>
+                        <li>Mastering Customer Service and Sales — African Management Initiative</li>
+                    </ul>
+                </div>
+                
+                <div class="cert-box">
+                    <h3>Online Learning</h3>
+                    <ul class="skill-list">
+                        <li><strong>2017 – Present:</strong> Continuous online training, certification and skilling in IT and development</li>
+                        <li><strong>Sept 2016 – Sept 2017:</strong> African Management Initiative program</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Me</h2>
+            </div>
+            
+            <div class="contact-content">
+                <p style="text-align: center; font-size: 1.2rem; margin-bottom: 40px;">I'm currently exploring new opportunities in IT, Full-Stack Development, and Cybersecurity. Feel free to reach out for collaborations, mentorship, or job opportunities.</p>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>
+                            <a href="mailto:leahajoseph@gmail.com" class="contact-link">
+                                leahajoseph@gmail.com
+                            </a>
+                        </p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>+254 711 780 566</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>
+                            <a href="https://linkedin.com/in/leahajoseph" target="_blank" class="contact-link">
+                                linkedin.com/in/leahajoseph
+                            </a>
+                        </p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>
+                            <a href="https://github.com/lea-j-ops" target="_blank" class="contact-link">
+                                github.com/lea-j-ops
+                            </a>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="resume-upload">
+                    <h3>Submit Your Resume</h3>
+                    <p>If you'd like to share opportunities or collaborate, you can upload your resume here.</p>
+                    <div class="upload-btn" onclick="document.getElementById('resume-upload-input').click()">
+                        <i class="fas fa-upload"></i> Upload Resume
+                    </div>
+                    <input type="file" id="resume-upload-input" style="display: none;" accept=".pdf,.doc,.docx">
+                    <p style="font-size: 0.9rem; margin-top: 10px; color: var(--gray-dark);">Accepted formats: PDF, DOC, DOCX</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Leah Achieng Joseph</h3>
+                    <p>IT Professional transitioning from business operations to Full Stack Development, MERN Stack, and Cybersecurity.</p>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/leahajoseph" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/lea-j-ops" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://twitter.com/@leahAchi" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://codepen.io/leahajoseph" target="_blank"><i class="fab fa-codepen"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="skill-list" style="color: white;">
+                        <li><a href="#home" style="color: white; text-decoration: none;">Home</a></li>
+                        <li><a href="#about" style="color: white; text-decoration: none;">About</a></li>
+                        <li><a href="#skills" style="color: white; text-decoration: none;">Skills</a></li>
+                        <li><a href="#projects" style="color: white; text-decoration: none;">Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> leahajoseph@gmail.com</p>
+                        <p><i class="fas fa-phone"></i> +254 711 780 566</p>
+                        <p><i class="fab fa-linkedin"></i> 
+                            <a href="https://linkedin.com/in/leahajoseph" target="_blank" style="color: white; text-decoration: none;">
+                                Leah Achieng Joseph
+                            </a>
+                        </p>
+                        <p><i class="fab fa-github"></i> 
+                            <a href="https://github.com/lea-j-ops" target="_blank" style="color: white; text-decoration: none;">
+                                lea-j-ops
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Leah Achieng Joseph. All rights reserved.</p>
+         </div>
+        </div>
+    </footer>
+
+    <script>
+        // Project data
+        const projects = {
+            1: {
+                title: "Portfolio Website",
+                description: "A responsive portfolio website built with HTML5, CSS3, and JavaScript featuring modern design principles and smooth animations. This project showcases my front-end development skills and attention to user experience design.",
+                longDescription: `<p>This portfolio website was built from scratch using modern web technologies. It features:</p>
+                <ul>
+                    <li>Fully responsive design that works on all devices</li>
+                    <li>Smooth animations and transitions using CSS3</li>
+                    <li>Interactive elements with JavaScript</li>
+                    <li>Clean, modern design with a turquoise green and white theme</li>
+                    <li>Project showcase with detailed modals</li>
+                    <li>Contact form with resume upload functionality</li>
+                </ul>
+                <p>The website demonstrates my ability to create visually appealing and functional web interfaces that provide excellent user experiences.</p>`,
+                tech: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+                link: "#"
+            },
+            2: {
+                title: "E-Commerce Platform",
+                description: "Full-stack e-commerce application with user authentication, product catalog, and payment integration. Built using the MERN stack (MongoDB, Express, React, Node.js).",
+                longDescription: `<p>This full-stack e-commerce platform demonstrates my ability to build complete web applications. Key features include:</p>
+                <ul>
+                    <li>User authentication and authorization system</li>
+                    <li>Product catalog with search and filtering capabilities</li>
+                    <li>Shopping cart functionality</li>
+                    <li>Secure payment integration (Stripe API)</li>
+                    <li>Admin dashboard for product management</li>
+                    <li>Order tracking and history</li>
+                </ul>
+                <p>The application follows RESTful API design principles and uses JWT for secure authentication. The frontend is built with React for a dynamic user experience, while the backend uses Node.js and Express with MongoDB for data storage.</p>`,
+                tech: ["React", "Node.js", "MongoDB", "Express", "JWT", "Stripe API"],
+                link: "#"
+            },
+            3: {
+                title: "Security Dashboard",
+                description: "A cybersecurity monitoring dashboard that displays security metrics and alerts for system administrators. Built with Python for data processing and React for the frontend interface.",
+                longDescription: `<p>This cybersecurity dashboard was developed to help system administrators monitor security metrics in real-time. The application includes:</p>
+                <ul>
+                    <li>Real-time security alert system</li>
+                    <li>Visualization of security metrics and trends</li>
+                    <li>User activity monitoring</li>
+                    <li>Network traffic analysis</li>
+                    <li>Threat intelligence feed integration</li>
+                    <li>Customizable alert thresholds</li>
+                </ul>
+                <p>The backend uses Python for data collection and analysis, while the frontend is built with React for an interactive dashboard experience. Data visualization is handled using Chart.js for clear representation of security metrics.</p>
+                <p>This project demonstrates my interest in cybersecurity and my ability to create practical tools for security monitoring.</p>`,
+                tech: ["Python", "React", "Cybersecurity", "Data Visualization", "Chart.js", "REST API"],
+                link: "#"
+            }
+        };
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add active class to nav links on scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                if(window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if(link.getAttribute('href') === `#${currentSection}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Simple animation for skill cards and project cards on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe skill cards and project cards
+        document.querySelectorAll('.skill-category, .project-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.5s, transform 0.5s';
+            observer.observe(card);
+        });
+        
+        // Resume upload functionality
+        document.getElementById('resume-upload-input').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                alert(`Resume "${file.name}" uploaded successfully! Thank you for sharing.`);
+                // In a real application, you would upload the file to a server here
+                // For now, we'll just show an alert
+            }
+        });
+        
+        // Project modal functionality
+        const modal = document.getElementById('project-modal');
+        const closeModal = document.querySelector('.close-modal');
+        const modalTitle = document.getElementById('modal-project-title');
+        const modalBody = document.getElementById('modal-project-body');
+        const modalTech = document.getElementById('modal-project-tech');
+        const modalLink = document.getElementById('modal-project-link');
+        
+        // Open modal when project card is clicked
+        document.querySelectorAll('.project-card, .view-project-btn').forEach(element => {
+            element.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const projectCard = this.closest('.project-card');
+                const projectId = projectCard ? projectCard.getAttribute('data-project') : this.closest('.project-card').getAttribute('data-project');
+                
+                if (projectId && projects[projectId]) {
+                    const project = projects[projectId];
+                    
+                    // Set modal content
+                    modalTitle.textContent = project.title;
+                    modalBody.innerHTML = project.longDescription;
+                    
+                    // Set technology badges
+                    modalTech.innerHTML = '';
+                    project.tech.forEach(tech => {
+                        const badge = document.createElement('span');
+                        badge.className = 'tech-badge';
+                        badge.textContent = tech;
+                        modalTech.appendChild(badge);
+                    });
+                    
+                    // Set project link
+                    modalLink.href = project.link;
+                    
+                    // Show modal
+                    modal.style.display = 'flex';
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+        });
+        
+        // Close modal when X is clicked
+        closeModal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close modal when clicking outside the modal content
+        window.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+        
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && modal.style.display === 'flex') {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+    </script>
+</body>
+</html>
